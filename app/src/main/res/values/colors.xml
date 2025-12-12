@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Orange">#FF8400</color>
+    <color name="bg">#FBF6EA</color>
+    <color name="yellow">#FBBE4D</color>   <!-- Top background & Verify button -->
+    <color name="cream_bg">#FBF6EA</color>       <!-- Page background -->
+    <color name="dark_text">#1B1E28</color>      <!-- Titles -->
+    <color name="grey_text">#6A6A6A</color>      <!-- Sub text -->
+    <color name="Page">#FDF6EC</color>      <!-- Sub text -->
+    <color name="Banner">#FFE7CB</color>      <!-- Sub text -->
+</resources>
+
